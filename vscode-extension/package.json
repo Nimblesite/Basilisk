@@ -1027,7 +1027,7 @@
   "dependencies": {
     "@nimblesite/shipwright-vscode": "^0.11.0",
     "@preact/signals-core": "^1.14.5",
-    "vscode-languageclient": "^11.0.1"
+    "vscode-languageclient": "^12.0.0"
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
@@ -1040,8 +1040,8 @@
     "@vscode/vsce": "^4.1.1",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "eslint": "^10.15.0",
-    "glob": "^14.0.6",
+    "eslint": "^10.16.0",
+    "glob": "^15.0.0",
     "mocha": "^12.0.0",
     "typescript": "^7.0.2",
     "typescript-eslint": "^8.74.0"
