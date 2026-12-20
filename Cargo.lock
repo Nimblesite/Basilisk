@@ -262,7 +262,7 @@ dependencies = [
  "ruff_python_ast",
  "ruff_python_parser",
  "ruff_text_size",
- "salsa 0.28.7",
+ "salsa 0.29.0",
  "serde",
  "serde_json",
  "tempfile",
@@ -331,7 +331,7 @@ version = "0.0.0-PLACEHOLDER"
 dependencies = [
  "basilisk-common",
  "basilisk-test-utils",
- "salsa 0.28.7",
+ "salsa 0.29.0",
  "serde",
  "serde_json",
 ]
@@ -360,7 +360,7 @@ dependencies = [
  "ruff_python_parser",
  "ruff_python_stdlib",
  "ruff_text_size",
- "salsa 0.28.7",
+ "salsa 0.29.0",
  "serde",
  "serde_json",
  "sysinfo",
@@ -462,7 +462,7 @@ dependencies = [
  "basilisk-db",
  "basilisk-parser",
  "basilisk-resolver",
- "salsa 0.28.7",
+ "salsa 0.29.0",
  "serde_json",
 ]
 
@@ -2941,9 +2941,9 @@ dependencies = [
 
 [[package]]
 name = "salsa"
-version = "0.28.7"
+version = "0.29.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bd5148601955971930fd37496e45eb2edc0be3e2281b9d8d63eead691ce8914b"
+checksum = "9843d333573a320f84e919104645308e096fb1baa25338880e37074f9eace430"
 dependencies = [
  "boxcar",
  "crossbeam-queue",
@@ -2957,8 +2957,8 @@ dependencies = [
  "portable-atomic",
  "rayon",
  "rustc-hash",
- "salsa-macro-rules 0.28.7",
- "salsa-macros 0.28.7",
+ "salsa-macro-rules 0.29.0",
+ "salsa-macros 0.29.0",
  "smallvec",
  "thin-vec",
  "tracing",
@@ -2972,9 +2972,12 @@ checksum = "de6872462ac73d39969a836273c24163e6a26a4e08f5114fcd80e25af30ea9c6"
 
 [[package]]
 name = "salsa-macro-rules"
-version = "0.28.7"
+version = "0.29.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3cb73471a56622d81575f106a5da1c807d5d01b0e48ac31196dd1becfe8ec976"
+checksum = "c74e0dacdaa3b612aca7e9ea86d281fd8ac70c780199f7dc90833ccf85acc353"
+dependencies = [
+ "salsa-macros 0.29.0",
+]
 
 [[package]]
 name = "salsa-macros"
@@ -2990,9 +2993,9 @@ dependencies = [
 
 [[package]]
 name = "salsa-macros"
-version = "0.28.7"
+version = "0.29.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4eee1f33b33ff39441c4d5487e442fd7347b0505030ee69b1bb7c79c2a6a1d79"
+checksum = "e9e2f7463b4cc9ad89004b8eccdc195960ed65a68605858a9f40ba0438311c62"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3437,9 +3440,9 @@ checksum = "1f3ccbac311fea05f86f61904b462b55fb3df8837a366dfc601a0161d0532f20"
 
 [[package]]
 name = "tokio"
-version = "1.54.1"
+version = "1.54.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3"
+checksum = "f7702d3d4e86c25d85d951165f46c3ca888d603a63ed730268bec62f60d67312"
 dependencies = [
  "bytes",
  "libc",
@@ -3607,9 +3610,9 @@ checksum = "8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3"
 
 [[package]]
 name = "tracing"
-version = "0.1.44"
+version = "0.1.45"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100"
+checksum = "9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77"
 dependencies = [
  "pin-project-lite",
  "tracing-attributes",
@@ -3618,13 +3621,13 @@ dependencies = [
 
 [[package]]
 name = "tracing-attributes"
-version = "0.1.31"
+version = "0.1.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da"
+checksum = "a1bf18edb3c3149ac77584ae2b04ad490ff938f9acf35a61296cf105509fef64"
 dependencies = [
  "proc-macro2",
  "quote",
- "syn 2.0.119",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -3650,9 +3653,9 @@ dependencies = [
 
 [[package]]
 name = "tracing-subscriber"
-version = "0.3.23"
+version = "0.3.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cb7f578e5945fb242538965c2d0b04418d38ec25c79d160cd279bf0731c8d319"
+checksum = "9e98ad6ef3fc67ef03a0d0907ced80cb96de58862a9bcca4cb7b97405178c213"
 dependencies = [
  "matchers",
  "nu-ansi-term",
