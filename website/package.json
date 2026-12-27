@@ -13,10 +13,10 @@
     "test:e2e:ui": "playwright test --ui"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8",
-    "@playwright/test": "^1.66.0",
+    "@11ty/eleventy": "^3.2.0",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "eleventy-plugin-techdoc": "^0.2.0",
-    "markdown-it": "^15.1.0"
+    "markdown-it": "^15.2.1"
   }
 }
